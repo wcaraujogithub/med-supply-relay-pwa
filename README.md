@@ -166,6 +166,9 @@ The synchronization engine sends:
 - supply items;
 - demand items.
 
+See the [offline sync state machine](docs/architecture/offline-sync-state-machine.md)
+for the stored status values, retry triggers and handling of rejected items.
+
 ---
 
 ## Sync issue visibility
